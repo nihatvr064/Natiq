@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\PresentationLayer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookManagmentSystem-master\\PresentationLayer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs",
+              "RelativeToolTip": "BookManagmentSystem-master\\DataAccessLayer\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T11:40:44.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\PresentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "BookManagmentSystem-master\\PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\PresentationLayer\\Program.cs",
+              "RelativeToolTip": "BookManagmentSystem-master\\PresentationLayer\\Program.cs",
+              "ViewState": "AgIAALYBAAAAAAAAAAAAAL8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T11:27:32.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookManagmentSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj",
+              "RelativeDocumentMoniker": "BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj",
+              "ToolTip": "C:\\Users\\nihat\\Downloads\\BookManagmentSystem-master\\BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj",
+              "RelativeToolTip": "BookManagmentSystem-master\\BookManagmentSystem\\BookManagmentSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T11:27:19.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

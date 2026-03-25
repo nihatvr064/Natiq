@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BookManagmentSystem-master",
+    "\\BookManagmentSystem-master\\BusinessLogicLayer\\Service",
+    "\\BookManagmentSystem-master\\DataAccessLayer\\Migrations",
+    "\\BookManagmentSystem-master\\DataAccessLayer\\Models",
+    "\\BookManagmentSystem-master\\DataAccessLayer\\Repository",
+    "\\BookManagmentSystem-master\\PresentationLayer"
+  ],
+  "PreviewInSolutionExplorer": false
+}
